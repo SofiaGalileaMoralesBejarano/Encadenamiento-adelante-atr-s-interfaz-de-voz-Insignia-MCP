@@ -3,6 +3,7 @@
 
 ### Insignia de curso Clude posteada en Linkedin:
 ## www.linkedin.com/in/sofia-galilea-morales-bejarano-954b10322
+### Link del post: https://www.linkedin.com/in/sofia-galilea-morales-bejarano-954b10322/?trk=public-profile-join-page
 
 # Motor de Inferencia - 3er Parcial Sistema Experto de Compras
 
