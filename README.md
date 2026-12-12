@@ -5,14 +5,7 @@
 ## www.linkedin.com/in/sofia-galilea-morales-bejarano-954b10322
 # Motor de Inferencia - 3er Parcial (Sistema Experto de Compras)
 
-Este proyecto extiende el motor de inferencia lógico agregando **encadenamiento hacia adelante**, **encadenamiento hacia atrás** e **interfaz de voz** en español, aplicado a un dominio de decisión de compras (shopping).
-
-## Requisitos e Instalación
-1. Tener instalado **Python 3.8 o superior**.
-2. Instalar las librerías de reconocimiento y síntesis de voz:
-```bash
-pip install SpeechRecognition pyttsx3 pyaudio
-```
+Este proyecto extiende el motor de inferencia lógico agregando encadenamiento hacia adelante, encadenamiento hacia atrás e interfaz de voz en español, aplicado a un dominio de decisión de compras
 
 ## Cómo ejecutar
 ```bash
