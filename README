@@ -1,0 +1,20 @@
+# Motor de Inferencia - 3er Parcial
+
+Este proyecto extiende el motor de inferencia lógico con **encadenamiento hacia adelante**, **encadenamiento hacia atrás** e **interfaz de voz**.
+
+## Requisitos e Instalación
+1. Tener instalado Python 3.8 o superior.
+2. Instalar las dependencias necesarias:
+```bash
+pip install SpeechRecognition pyttsx3 pyaudio
+```
+
+## Cómo ejecutar
+```bash
+python motor_inferencia.py
+```
+
+## Funcionalidades
+* **Encadenamiento hacia adelante (Opción 1):** Evalúa la base de hechos inicial y dispara las reglas secuencialmente hasta deducir todo el conocimiento posible, mostrando el orden de disparo.
+* **Encadenamiento hacia atrás (Opciones 2 y 3):** Permite ingresar una meta (por texto o dictada por micrófono) y retrocede por las reglas buscando submetas hasta comprobar si es verdadera o falsa.
+* **Interfaz de voz:** Utiliza `SpeechRecognition` para capturar metas o hechos desde el micrófono y `pyttsx3` para leer las deducciones y resultados en voz alta.
